@@ -1,0 +1,12 @@
+{
+  "name": "practice-4-native-http",
+  "version": "1.0.0",
+  "description": "Практична робота №4: Нативний HTTP у Node.js без фреймворків",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": ["nodejs", "http", "native", "rest-api"],
+  "author": "",
+  "license": "MIT"
+}
